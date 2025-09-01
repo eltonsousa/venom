@@ -1,0 +1,15 @@
+# Node.js
+# Ignora a pasta de dependências
+/node_modules
+
+# Arquivos de debug e logs
+npm-debug.log*
+.log
+.env
+*.env
+
+# Pastas de sessão da Venom Bot
+/tokens
+# Mude se usar outro nome.
+/new-session
+/tokens.json
